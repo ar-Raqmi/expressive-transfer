@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #FFB1C8;          /* M3 Expressive Pink */
+  --color-primary-dark: #D988A1;
+  --color-primary-container: #FFD9E2;
+  --color-on-primary-container: #3E001D;
+  --color-secondary: #8EEDB0;        /* M3 Expressive Green */
+  --color-secondary-dark: #6FC18D;
+  --color-secondary-container: #C4FFCB;
+  --color-on-secondary-container: #00210E;
+  --color-surface: #FCFCFC;
+  --color-surface-container: #F3F3F3;
+  --color-on-surface: #1E1E1E;
+}
+
+@font-face {
+  font-family: 'Outfit';
+  src: url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap');
+}
+
+:root {
+  background-color: var(--color-surface);
+  color: var(--color-on-surface);
+  font-family: 'Outfit', 'Inter', system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: flex-start;
+  min-height: 100vh;
+  width: 100vw;
+  overflow-x: hidden;
+  background-color: #fafafa;
+}
+
+#root {
+  width: 100%;
+}
+
+.m3e-card {
+  border-radius: 32px; /* Generous rounding */
+}
+
+.m3e-button {
+  border-radius: 9999px; /* Fully rounded buttons */
+}
+
+.markdown-body h1 {
+  font-size: 1.5em;
+  font-weight: 700;
+  margin-bottom: 0.5em;
+}
+.markdown-body h2 {
+  font-size: 1.25em;
+  font-weight: 700;
+  margin-bottom: 0.5em;
+}
+.markdown-body p {
+  margin-bottom: 1em;
+}
+.markdown-body ul {
+  list-style-type: disc;
+  padding-left: 1.5em;
+  margin-bottom: 1em;
+}
+.markdown-body ol {
+  list-style-type: decimal;
+  padding-left: 1.5em;
+  margin-bottom: 1em;
+}
+.markdown-body a {
+  color: var(--color-primary-dark);
+  text-decoration: underline;
+}

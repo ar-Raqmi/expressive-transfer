@@ -1,0 +1,6 @@
+{
+  "name": "Expressive Transfer",
+  "description": "A temporary secure file sharing application using Convex, featuring Material 3 Expressive design with Pink and Green color schemes, QR codes, and expiring links.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
