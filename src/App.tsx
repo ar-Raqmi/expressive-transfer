@@ -281,20 +281,30 @@ function UploadScreen() {
         <AnimatePresence mode="wait">
           {step === 'drop' && (
             <motion.div key="drop_container">
-              <div className="flex bg-surface-container rounded-full p-1 mb-6">
-                <button
+              {/* @ts-expect-error M3E web component */}
+              <m3e-button-group variant="connected" className="mb-6">
+                {/* @ts-expect-error M3E web component */}
+                <m3e-button
+                  variant="tonal"
+                  toggle
+                  selected={transferMode === 'file'}
                   onClick={() => setTransferMode('file')}
-                  className={`flex-1 py-3 rounded-full font-bold text-sm transition-all ${transferMode === 'file' ? 'bg-white shadow-sm text-primary-dark' : 'text-gray-500 hover:text-gray-700'}`}
                 >
                   File
-                </button>
-                <button
+                  {/* @ts-expect-error M3E web component */}
+                </m3e-button>
+                {/* @ts-expect-error M3E web component */}
+                <m3e-button
+                  variant="tonal"
+                  toggle
+                  selected={transferMode === 'text'}
                   onClick={() => setTransferMode('text')}
-                  className={`flex-1 py-3 rounded-full font-bold text-sm transition-all ${transferMode === 'text' ? 'bg-white shadow-sm text-primary-dark' : 'text-gray-500 hover:text-gray-700'}`}
                 >
                   Text
-                </button>
-              </div>
+                  {/* @ts-expect-error M3E web component */}
+                </m3e-button>
+                {/* @ts-expect-error M3E web component */}
+              </m3e-button-group>
 
               {transferMode === 'file' ? (
                 <motion.div
